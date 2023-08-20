@@ -12,7 +12,11 @@ export default {
         'lightMode-small': "url('/src/`assets/images/Light Landing Page Mobile.png')",
         'darkMode-larage': "url('/src/assets/images/Dark Landing Page.png')",
         'darkMode-small': "url('/src/assets/images/Dark Landing Page Mobile.png')",
-      }
+      },
+      colors: {
+        'lightMode-primary' : '#1E1E1E',
+        'darkMode-primary' : '#E6E6E6',
+      },
     },
   },
   plugins: [],
