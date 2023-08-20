@@ -6,6 +6,10 @@ export default {
   ],
   darkMode: "class",
   theme: {
+    fontFamily: {
+      'k2d': ['K2D', 'sans-serif'],
+      'ranchers': ['Ranchers', 'sans-serif'],
+    },
     extend: {
       backgroundImage: {
         'lightMode-larage': "url('/src/assets/images/Light Landing Page.png')",

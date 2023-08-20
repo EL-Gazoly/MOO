@@ -4,6 +4,9 @@ const Landing = () => {
   return (
     <div className=''>
        <Header />
+       <div className="body flex flex-col px-4">
+
+       </div>
 
     </div>
   )

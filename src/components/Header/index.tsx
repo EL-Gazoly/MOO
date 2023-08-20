@@ -5,7 +5,7 @@ import { useTheme } from '../../contexts/ThemeContext'
 const Header = () => {
     const { isDarkMode } = useTheme()
   return (
-    <div className="heading w-full flex flex-wrap items-center py-8 px-4 justify-between">
+    <div className="heading w-full flex flex-wrap items-center py-8 px-4 justify-between font-k2d">
     <div className="logo w-32 h-11 md:w-[151px] md:h-14">
         <img src={isDarkMode? DarkLogo : Logo} alt="logo" className='' />
     </div>
