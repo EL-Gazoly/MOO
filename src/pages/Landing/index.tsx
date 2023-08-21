@@ -13,8 +13,8 @@ const Landing = () => {
   return (
     <div className=' '>
        <Header />
-       <div className="flex flex-col px-4  text-lightMode-primary dark:text-darkMode-primary xl:mx-28 h-screen">
-            <div className="home flex flex-col sm:flex-row sm:justify-between">
+       <div className="flex flex-col px-4  text-lightMode-primary dark:text-darkMode-primary  h-screen">
+            <div className="home flex flex-col sm:flex-row sm:justify-between xl:mx-28">
                 <div className="intro-text flex flex-col items-start text-left sm:w-[1005px] gap-y-4 sm:gap-y-8">
                     <h1 className=" font-ranchers text-[58px] md:text-8xl">Stress-free <br /> social media <br /> experience.</h1>
                     <p className="text-base sm: break-words lg:hidden w-[320px]">
@@ -42,7 +42,7 @@ const Landing = () => {
                 </div>
               
             </div>
-            <button className=" bg-lightMode-primary text-darkMode-primary dark:bg-darkMode-primary dark:text-lightMode-primary sm:text-xl py-4 w-[232px] rounded-lg mt-4 sm:mt-8">
+            <button className=" bg-lightMode-primary text-darkMode-primary xl:mx-28 dark:bg-darkMode-primary dark:text-lightMode-primary sm:text-xl py-4 w-[232px] rounded-lg mt-4 sm:mt-8">
                     Join MOO
             </button>
             <div className="body flex flex-col items-center justify-center text-center">
@@ -51,9 +51,34 @@ const Landing = () => {
                         <h1 className=" text-4xl sm:text-[64px] ">MOO Countdown</h1>
                         <span className=" text-base sm:text-xl">Reviling the Follower and Like in</span>
                     </div>
-                    <span className=" text-[64px]">45:30:21</span>
+                    <div className="flex gap-2 sm:gap-5">
+                        <div>
+                            <span className="countdown font-k2d text-4xl">
+                                <span style={{"--value":15}}></span>
+                            </span>
+                            days
+                        </div> 
+                        <div>
+                            <span className="countdown font-k2d text-4xl">
+                                <span style={{"--value":10}}></span>
+                            </span>
+                            hours
+                        </div> 
+                        <div>
+                            <span className="countdown font-k2d text-4xl">
+                            <span style={{"--value":24}}></span>
+                            </span>
+                            min
+                        </div> 
+                        <div>
+                            <span className="countdown font-k2d text-4xl">
+                            <span style={{"--value":24}}></span>
+                            </span>
+                            sec
+                        </div>
+                        </div>
                  </div>
-                 <div className="features font-k2d text-lightMode-primary dark:text-darkMode-primary flex flex-col gap-y-8 items-center justify-center">
+                 <div className="features xl:mx-28 mr-20 font-k2d text-lightMode-primary dark:text-darkMode-primary flex flex-col gap-y-8 items-center justify-center">
                     <h1 className=" text-5xl">Features</h1>
                     <div className=" flex flex-col sm:flex-row items-center justify-center">
                     <span className=" md:w-[315] md:text-3xl">Post, like, share, and follow without the pressure of usernames or numbers</span>
@@ -71,6 +96,7 @@ const Landing = () => {
                     <span className=" w-[424px] sm:text-3xl">Stress-free expression and freedom of speech</span>
                  </div>
             </div>
+            <Footer />
 
           
           
