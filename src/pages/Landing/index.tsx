@@ -56,24 +56,28 @@ const Landing = () => {
                     <div className="flex gap-2 sm:gap-5 items-center justify-center mb-16">
                         <div>
                             <span className="countdown font-k2d text-4xl">
+                               {/* @ts-ignore */}
                                 <span style={{"--value":15}}></span>
                             </span>
                             days
                         </div> 
                         <div>
                             <span className="countdown font-k2d text-4xl">
+                                {/* @ts-ignore */}
                                 <span style={{"--value":10}}></span>
                             </span>
                             hours
                         </div> 
                         <div>
                             <span className="countdown font-k2d text-4xl">
+                            {/* @ts-ignore */}
                             <span style={{"--value":24}}></span>
                             </span>
                             min
                         </div> 
                         <div>
                             <span className="countdown font-k2d text-4xl">
+                            {/* @ts-ignore */}
                             <span style={{"--value":24}}></span>
                             </span>
                             sec
