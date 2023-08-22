@@ -47,7 +47,7 @@ const Landing = () => {
 </button>
 
 
-            <div className="body flex flex-col items-center justify-center text-center">
+            <div className="body flex flex-col items-center justify-center text-center gap-y-12">
                  <div className="coutdown-div mt-[70px] grid grid-cols-1  gap-y-6 text-center">
                     <div className="top font-k2d grid grid-cols-1 sm:gap-y-9 text-center">
                         <h1 className=" text-4xl sm:text-[64px] ">MOO Countdown</h1>
@@ -82,12 +82,12 @@ const Landing = () => {
                  </div>
                  <div className="features  font-k2d text-lightMode-primary dark:text-darkMode-primary flex flex-col gap-y-8 items-center justify-center">
                     <h1 className=" text-5xl">Features</h1>
-                    <div className=" flex flex-col sm:flex-row items-center justify-center">
-                    <span className=" md:w-[315] md:text-3xl w-80">Post, like, share, and follow without the pressure of usernames or numbers</span>
-                    <div className="w-[145.76px] h-[320px] md:w-[291.663px] md:h-[590px] flex items-center justify-center" >
+                    <div className=" flex flex-col md:flex-row items-center justify-center">
+                    <span className=" md:w-[315] sm:text-3xl w-80">Post, like, share, and follow without the pressure of usernames or numbers</span>
+                    <div className="w-[145.76px] h-[320px] sm:w-[291.663px] sm:h-[590px] flex items-center justify-center" >
                         <img  src={isDarkMode? PhoneDarkShap : PhoneLightShap} alt="phone shape" />
                     </div>
-                    <span className="md:w-80 md:text-3xl">No need to worry about how many likes or followers you have</span>
+                    <span className="md:w-80 sm:text-3xl">No need to worry about how many likes or followers you have</span>
                     </div>
                  </div>
 
