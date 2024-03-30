@@ -7,7 +7,9 @@ import BackGroundLight from '@/assets/background/light.svg'
 import HeroSection from './HeroSection';
 
 
+
 import { Button } from '@nextui-org/button'
+import CountDownSection from './CountDownSection';
 
 
 const Landing = () => {
@@ -23,6 +25,7 @@ const Landing = () => {
         <div className=' absolute top-0 left-0  pt-[52px] px-5 w-full'>
          <Header />
          <HeroSection />
+        <CountDownSection />
          
 
            

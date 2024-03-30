@@ -5,11 +5,7 @@ import BackGroundDark from '@/assets/background/dark.svg'
 
 export default function Home() {
   return (
-   <div className="bg-dark w-screen h-screen text-primary-light"
-    style={{
-      fontFamily: "K2D, sans-serif",
-    }}
-   >
+   <div className="bg-dark w-screen h-screen text-primary-light">
     <Landing />
 
    </div>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Ranchers, K2D, Nunito} from "next/font/google";
+import { k2d } from "./fonts";
 import "./globals.css";
 import {Providers} from "./providers";
 
@@ -18,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="landing-page-bg-dark">
-      <body >
+      <body className={k2d.className}>
          <Providers>
           {children}
         </Providers> 
