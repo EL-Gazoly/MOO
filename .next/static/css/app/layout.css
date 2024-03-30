@@ -853,6 +853,15 @@ video {
 .mt-\[70px\] {
   margin-top: 70px;
 }
+.mt-16 {
+  margin-top: 4rem;
+}
+.mt-8 {
+  margin-top: 2rem;
+}
+.mt-12 {
+  margin-top: 3rem;
+}
 .box-border {
   box-sizing: border-box;
 }
@@ -2167,6 +2176,10 @@ video {
 .text-sm {
   font-size: 0.875rem;
   line-height: 1.25rem;
+}
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
 }
 .font-medium {
   font-weight: 500;
