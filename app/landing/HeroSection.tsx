@@ -10,10 +10,10 @@ const HeroSection = () => {
         <h1 className={`${ranchers.className} text-[58px] text-left leading-normal`}>
           Stress-free social media experience.
         </h1>
-        <p className={`${k2d.className} text-base text-primary-light/60`}>
+        <p className={`text-base text-primary-light/60`}>
         Introducing MOO, the social media app for stress-free expression. No usernames or numbers.
         </p>
-        <Button className={`  mt-6 w-[172px] rounded-lg text-2xl`} color='primary'> Join MOO </Button>
+        <Button className={`  mt-6 w-[172px] h-[53px] rounded text-2xl`} color='primary'> Join MOO </Button>
   
       </div>
       <Image src={CowImage} alt='cow' />

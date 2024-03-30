@@ -792,6 +792,9 @@ video {
 .h-unit-8{
   height: var(--nextui-spacing-unit-8);
 }
+.h-\[53px\]{
+  height: 53px;
+}
 .max-h-64{
   max-height: 16rem;
 }
