@@ -16,8 +16,36 @@ const config: Config = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
+      colors: {
+        "primary-light": "#1E1E1E",
+        "primary-dark": "#E6E6E6",
+      },
+      fontFamily: {
+        k2d : ['K2D', 'sans-serif'],
+        ranchers: ['Ranchers', 'sans-serif'],
+        nunito: ['Nunito', 'sans-serif']
+      }
     },
   },
-  plugins: [nextui()],
+  plugins: [nextui({
+    themes:{
+      light: {
+        colors: {
+          "primary" : {
+            foreground: "#FFFFFF",
+            DEFAULT: "#1E1E1E",
+          }
+        }
+      },
+      dark:{
+        colors: {
+          "primary" : {
+            foreground: "#FFFFFF",
+            DEFAULT: "#E6E6E6",
+          }
+        }
+      }
+    }
+  })]
 };
 export default config;
