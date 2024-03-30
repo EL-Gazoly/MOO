@@ -8,7 +8,7 @@ export function Header() {
   return <div className=' flex w-full items-center justify-between'>
                 <Image src={LightLogo} width={126} height={46} alt='logo' />
                 <div className='flex items-center justify-center gap-x-4'>
-                    <Button className={` w-[77px] h-8 rounded`} color='primary'>Sign In</Button>
+                    <Button className={` w-[77px] h-8 rounded uppercase`} color='primary'>Sign In</Button>
                   
 
                 </div>
