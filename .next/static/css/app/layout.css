@@ -841,26 +841,26 @@ video {
 .mt-1 {
   margin-top: 0.25rem;
 }
+.mt-12 {
+  margin-top: 3rem;
+}
+.mt-16 {
+  margin-top: 4rem;
+}
 .mt-2 {
   margin-top: 0.5rem;
 }
 .mt-6 {
   margin-top: 1.5rem;
 }
+.mt-8 {
+  margin-top: 2rem;
+}
 .mt-\[34px\] {
   margin-top: 34px;
 }
 .mt-\[70px\] {
   margin-top: 70px;
-}
-.mt-16 {
-  margin-top: 4rem;
-}
-.mt-8 {
-  margin-top: 2rem;
-}
-.mt-12 {
-  margin-top: 3rem;
 }
 .box-border {
   box-sizing: border-box;
@@ -1117,6 +1117,9 @@ video {
 }
 .w-unit-8 {
   width: var(--nextui-spacing-unit-8);
+}
+.w-\[102px\] {
+  width: 102px;
 }
 .min-w-10 {
   min-width: 2.5rem;
@@ -1509,17 +1512,17 @@ video {
 .gap-y-2 {
   row-gap: 0.5rem;
 }
+.gap-y-3 {
+  row-gap: 0.75rem;
+}
 .gap-y-4 {
   row-gap: 1rem;
 }
-.gap-y-\[26px\] {
-  row-gap: 26px;
+.gap-y-5 {
+  row-gap: 1.25rem;
 }
 .gap-y-6 {
   row-gap: 1.5rem;
-}
-.gap-y-5 {
-  row-gap: 1.25rem;
 }
 .space-x-0 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-x-reverse: 0;
@@ -1530,6 +1533,9 @@ video {
   --tw-space-x-reverse: 0;
   margin-right: calc(0.125rem * var(--tw-space-x-reverse));
   margin-left: calc(0.125rem * calc(1 - var(--tw-space-x-reverse)));
+}
+.self-end {
+  align-self: flex-end;
 }
 .self-center {
   align-self: center;
@@ -1613,6 +1619,9 @@ video {
 }
 .rounded-small {
   border-radius: var(--nextui-radius-small);
+}
+.rounded-\[28px\] {
+  border-radius: 28px;
 }
 .\!rounded-l-none {
   border-top-left-radius: 0px !important;
@@ -1805,6 +1814,10 @@ video {
 }
 .border-t-transparent {
   border-top-color: transparent;
+}
+.bg-\[\#EDEDED\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(237 237 237 / var(--tw-bg-opacity));
 }
 .bg-background {
   --tw-bg-opacity: 1;
@@ -2058,6 +2071,10 @@ video {
   padding-top: 1rem;
   padding-bottom: 1rem;
 }
+.py-8 {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
 .\!pb-0 {
   padding-bottom: 0px !important;
 }
@@ -2109,6 +2126,18 @@ video {
 .pt-\[52px\] {
   padding-top: 52px;
 }
+.pb-5 {
+  padding-bottom: 1.25rem;
+}
+.pb-3 {
+  padding-bottom: 0.75rem;
+}
+.pb-2 {
+  padding-bottom: 0.5rem;
+}
+.pb-4 {
+  padding-bottom: 1rem;
+}
 .text-left {
   text-align: left;
 }
@@ -2131,6 +2160,10 @@ video {
   font-size: 1.5rem;
   line-height: 2rem;
 }
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+}
 .text-\[0\.55rem\] {
   font-size: 0.55rem;
 }
@@ -2146,6 +2179,9 @@ video {
 .text-\[58px\] {
   font-size: 58px;
 }
+.text-\[64px\] {
+  font-size: 64px;
+}
 .text-base {
   font-size: 1rem;
   line-height: 1.5rem;
@@ -2158,6 +2194,10 @@ video {
   font-size: var(--nextui-font-size-medium);
   line-height: var(--nextui-line-height-medium);
 }
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
 .text-small {
   font-size: var(--nextui-font-size-small);
   line-height: var(--nextui-line-height-small);
@@ -2169,17 +2209,6 @@ video {
 .text-xl {
   font-size: 1.25rem;
   line-height: 1.75rem;
-}
-.text-\[64px\] {
-  font-size: 64px;
-}
-.text-sm {
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-}
-.text-5xl {
-  font-size: 3rem;
-  line-height: 1;
 }
 .font-medium {
   font-weight: 500;
@@ -3140,6 +3169,14 @@ video {
 .placeholder\:text-warning-600::placeholder {
   --tw-text-opacity: 1;
   color: hsl(var(--nextui-warning-600) / var(--nextui-warning-600-opacity, var(--tw-text-opacity)));
+}
+.placeholder\:text-\[\#A8ACBF\]::-moz-placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(168 172 191 / var(--tw-text-opacity));
+}
+.placeholder\:text-\[\#A8ACBF\]::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(168 172 191 / var(--tw-text-opacity));
 }
 .before\:absolute::before {
   content: var(--tw-content);
