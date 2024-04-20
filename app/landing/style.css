@@ -23,3 +23,10 @@
         background-image: url('../../assets/background/dark-mobile.svg');
     }
 }
+
+@media screen and (min-width: 900px){
+   .sub-text::after{
+        content: "just posting, liking, sharing and following. And at the end of the year, all counts will be revealed to everyone and the website will restart. Join MOO and experience social media without the stress.";
+    }
+   
+}
