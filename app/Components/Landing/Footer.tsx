@@ -12,7 +12,7 @@ const Footer = () => {
   return (
     <div className={`${nunito.className} grid grid-cols-2 md:grid-cols-3 items-center md:justify-between mt-8 w-full bg-[#EDEDED] px-4 md:px-6 py-8 gap-y-10 pb-4 lg:px-36`}>
        
-            <Image src={Logo} alt='logo' width={100} height={37} className='max-w-96'/>
+            <Image src={Logo} alt='logo' className=' w-24 h-9 sm:w-28 md:w-32 lg:w-40 md:h-14'/>
             <div className=' flex flex-col gap-y-5 items-center justify-self-end md:justify-self-start'>
                 <div className=' flex items-center gap-x-4 '>
                 <Button isIconOnly color='primary' radius='full'  >

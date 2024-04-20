@@ -1218,6 +1218,9 @@ video {
 .w-32 {
   width: 8rem;
 }
+.w-24 {
+  width: 6rem;
+}
 .min-w-10 {
   min-width: 2.5rem;
 }
@@ -6424,6 +6427,10 @@ video {
     margin-bottom: 4rem;
   }
 
+  .sm\:w-28 {
+    width: 7rem;
+  }
+
   .sm\:max-w-96 {
     max-width: 24rem;
   }
@@ -6538,6 +6545,14 @@ video {
 
   .md\:w-40 {
     width: 10rem;
+  }
+
+  .md\:w-32 {
+    width: 8rem;
+  }
+
+  .md\:w-36 {
+    width: 9rem;
   }
 
   .md\:max-w-\[555px\] {
@@ -6756,6 +6771,10 @@ video {
   .lg\:w-fit {
     width: -moz-fit-content;
     width: fit-content;
+  }
+
+  .lg\:w-40 {
+    width: 10rem;
   }
 
   .lg\:flex-row {
