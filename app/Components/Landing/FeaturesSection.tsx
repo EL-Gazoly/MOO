@@ -14,7 +14,7 @@ const FeaturesSection = () => {
             <Image src={PhoneImage} alt='mobile' quality={100}/>
             <span>No need to worry about how many likes or followers you have</span>
         </div>
-        <div className=' relative'>
+        <div className=' relative hidden lg:block'>
             <span className=' w-56 absolute bottom-[48%] right-[117%] text-center'>Post, like, share, and follow without the pressure of usernames or numbers</span>
             <Image src={LeftVector} alt='left-vector' quality={100} className=' absolute bottom-[28%] right-[77%]' />
             <Image src={PhoneImage} alt='mobile' quality={100} />
