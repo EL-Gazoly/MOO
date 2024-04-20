@@ -1,5 +1,5 @@
 import React from 'react'
-import { k2d } from '../fonts'
+import { k2d } from '../../fonts'
 
 const CountDownSection = () => {
   return (

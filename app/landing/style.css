@@ -1,0 +1,25 @@
+.landing-page{
+    width: 100vw;
+    height: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.light-landing-page{
+    background-image: url('../../assets/background/light.svg') ;
+}
+
+
+.dark-landing-page{
+    background-image: url('../../assets/background/dark.svg');
+}
+
+
+@media screen and (max-width: 900px){
+    .light-landing-page{
+        background-image: url('../../assets/background/light-mobile.svg');
+    }
+    .dark-landing-page{
+        background-image: url('../../assets/background/dark-mobile.svg');
+    }
+}

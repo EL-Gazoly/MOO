@@ -1,42 +1,27 @@
-"use client"
-import { Header } from './header';
+import './style.css'
+import { Header } from '../Components/Landing/header';
 import React from 'react'
-import Image from 'next/image'
-import BackGroundDark from '@/assets/background/dark.svg'
-import BackGroundLight from '@/assets/background/light.svg'
-import HeroSection from './HeroSection';
-import CountDownSection from './CountDownSection';
-import FeaturesSection from './FeaturesSection';
-import Footer from './Footer';
+import HeroSection from '../Components/Landing/HeroSection';
+import CountDownSection from '../Components/Landing/CountDownSection';
+import FeaturesSection from '../Components/Landing/FeaturesSection';
+import Footer from '../Components/Landing/Footer';
 
 
 const Landing = () => {
   return (
-    <div className=' relative w-screen h-screen'>
-        <Image 
-            src={BackGroundLight}
-            layout='fill'
-            objectFit='cover'
-            quality={100}
-            alt='dark background'
-            className='w-screen h-screen'
-        />
-        <div className=' absolute top-0 left-0 flex flex-col  pt-[52px]  w-full'>
+    <div className='relative w-screen h-screen landing-page light-landing-page pt-[52px]'>
+   
         <div className='flex flex-col px-5'>
-        <Header />
-        <HeroSection />
-        <CountDownSection />
-        <FeaturesSection />
+            <Header />
+            <HeroSection />
+            <CountDownSection />
+            <FeaturesSection />
         </div>
+        
         <Footer />
-         
 
-           
+</div>
 
-        </div>
-    Home
-    
-    </div>
   )
 }
 
