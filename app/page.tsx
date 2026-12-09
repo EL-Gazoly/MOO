@@ -1,13 +1,17 @@
-import Image from "next/image";
-import { Button } from "@nextui-org/button";
-import Landing from "./landing/page";
-import BackGroundDark from '@/assets/background/dark.svg'
+import { Features } from "@/components/landing/features";
+import { Footer } from "@/components/landing/footer";
+import { Hero } from "@/components/landing/hero";
+import { HowItWorks } from "@/components/landing/how-it-works";
+import { RevealSection } from "@/components/landing/reveal-section";
 
 export default function Home() {
   return (
-   <div className="bg-dark w-screen h-screen text-primary-light">
-    <Landing />
-
-   </div>
+    <main>
+      <Hero />
+      <RevealSection />
+      <HowItWorks />
+      <Features />
+      <Footer />
+    </main>
   );
 }

@@ -2,8 +2,92 @@
 @tailwind components;
 @tailwind utilities;
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+@layer base {
+  :root {
+    --background: 42 38% 96%;
+    --foreground: 0 0% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 11%;
+    --primary: 0 0% 11%;
+    --primary-foreground: 42 38% 96%;
+    --secondary: 350 70% 93%;
+    --secondary-foreground: 0 0% 11%;
+    --muted: 42 25% 91%;
+    --muted-foreground: 0 0% 38%;
+    --accent: 350 78% 86%;
+    --accent-foreground: 0 0% 11%;
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 18% 84%;
+    --input: 40 18% 80%;
+    --ring: 350 60% 62%;
+    --radius: 1rem;
+    --moo-pink: 350 62% 72%;
+    --moo-grass: 140 38% 42%;
+    --moo-bell: 45 95% 55%;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 42 30% 93%;
+    --card: 0 0% 11%;
+    --card-foreground: 42 30% 93%;
+    --popover: 0 0% 11%;
+    --popover-foreground: 42 30% 93%;
+    --primary: 42 30% 93%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 350 25% 20%;
+    --secondary-foreground: 42 30% 93%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 350 40% 32%;
+    --accent-foreground: 42 30% 93%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 0 0% 24%;
+    --ring: 350 55% 65%;
+    --moo-pink: 350 50% 62%;
+    --moo-grass: 140 35% 50%;
+    --moo-bell: 45 85% 58%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-wide;
+  }
+}
+
+@layer utilities {
+  /* Holstein spots, drawn once as a mask so they follow the theme colour. */
+  .cow-print::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-color: hsl(var(--foreground) / 0.06);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cg fill='black'%3E%3Cpath d='M60 70c30-40 90-30 110 10s-10 80-50 85-90-10-60-95z'/%3E%3Cpath d='M320 40c40-20 90 10 85 55s-60 60-90 35-35-70 5-90z'/%3E%3Cpath d='M240 270c50-30 110 0 100 55s-70 80-110 50-40-80 10-105z'/%3E%3Cpath d='M30 340c35-25 80-5 80 35s-45 70-75 50-40-60-5-85z'/%3E%3Cpath d='M430 400c25-20 65 0 60 35s-35 50-60 35-25-50 0-70z'/%3E%3Cpath d='M170 440c20-14 50 0 45 28s-30 38-48 26-16-40 3-54z'/%3E%3C/g%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cg fill='black'%3E%3Cpath d='M60 70c30-40 90-30 110 10s-10 80-50 85-90-10-60-95z'/%3E%3Cpath d='M320 40c40-20 90 10 85 55s-60 60-90 35-35-70 5-90z'/%3E%3Cpath d='M240 270c50-30 110 0 100 55s-70 80-110 50-40-80 10-105z'/%3E%3Cpath d='M30 340c35-25 80-5 80 35s-45 70-75 50-40-60-5-85z'/%3E%3Cpath d='M430 400c25-20 65 0 60 35s-35 50-60 35-25-50 0-70z'/%3E%3Cpath d='M170 440c20-14 50 0 45 28s-30 38-48 26-16-40 3-54z'/%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-size: 520px;
+    mask-size: 520px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
 }
