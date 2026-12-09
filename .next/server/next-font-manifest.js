@@ -1,1 +1,0 @@
-self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/adhamelgazoly/Documents/Projects/MOO/app/layout\":[\"static/media/1ce92827bcd16872-s.p.woff2\",\"static/media/f20c3749fc6b6920-s.p.woff2\",\"static/media/2e36edc8be3c538c-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
