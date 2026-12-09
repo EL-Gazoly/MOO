@@ -34,3 +34,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude / graphify
+.claude/
+graphify-out/
+
+# local env
+.env
